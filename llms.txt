@@ -1,0 +1,57 @@
+# Department of Theoretical Physics of Fundamental Interactions and Complex Systems (DFTIFSC)
+
+> Theoretical Physics Department of the Argentine National Atomic Energy Commission (CNEA), at the TANDAR Laboratory, Centro Atómico Constituyentes, Buenos Aires, Argentina. Spanish name: Departamento de Física Teórica de Interacciones Fundamentales y Sistemas Complejos.
+
+We are the Theoretical Physics Department of the Gerencia de Investigación y Aplicaciones (GIyA) of the Argentine National Atomic Energy Commission (CNEA), based at the Centro Atómico Constituyentes in Buenos Aires. Our research ranges from quantum chaos, open quantum systems and complex networks to hadronic matter under extreme conditions, quantum field theory, nuclear physics, quantum liquids and atomistic simulation of materials.
+
+## Main pages
+
+- [Research lines](https://dftifsc-cnea.github.io/research.html)
+- [People](https://dftifsc-cnea.github.io/people.html)
+- [Publications](https://dftifsc-cnea.github.io/publications.html): 1043 works by department members
+- [Opportunities for students and postdocs](https://dftifsc-cnea.github.io/join.html)
+- [Spanish version](https://dftifsc-cnea.github.io/es/)
+
+## Quantum chaos and complex systems
+
+Semiclassical methods and quantum chaos, open and dissipative quantum maps, scrambling and out-of-time-order correlators, phase-space representations, quantum information, and the Google matrix and dynamics of complex networks.
+
+- [Pablo D. Bergamasco](https://dftifsc-cnea.github.io/people-bergamasco.html): Researcher, CNEA
+- [Gabriel G. Carlo](https://dftifsc-cnea.github.io/people-carlo.html): Independent Researcher, CONICET
+- [Leonardo Ermann](https://dftifsc-cnea.github.io/people-ermann.html): Researcher, CNEA · Independent Researcher, CONICET
+- [Alejandro M. F. Rivas](https://dftifsc-cnea.github.io/people-rivas.html): Independent Researcher, CONICET
+- [Marcos Saraceno](https://dftifsc-cnea.github.io/people-saraceno.html): Consulting Researcher, CNEA
+- [Pablo Sesin](https://dftifsc-cnea.github.io/people-sesin.html): Researcher, CNEA
+- [Eduardo G. Vergini](https://dftifsc-cnea.github.io/people-vergini.html): Consulting Researcher, CNEA
+
+## Hadronic physics and dense matter
+
+Effective models of QCD (NJL, nonlocal chiral quark models), meson properties and the phase diagram of quark matter at finite temperature, density and strong magnetic fields, and applications to compact stars.
+
+- [Máximo Coppola](https://dftifsc-cnea.github.io/people-coppola.html): Researcher, CNEA
+- [Sebastián A. Ferraris](https://dftifsc-cnea.github.io/people-ferraris.html): Researcher, CNEA · PhD student
+- [María Florencia Izzo Villafañe](https://dftifsc-cnea.github.io/people-izzo-villafane.html): Researcher, CNEA
+- [Norberto N. Scoccola](https://dftifsc-cnea.github.io/people-scoccola.html): Consulting Researcher, CNEA · CONICET
+
+## Quantum field theory and condensed matter
+
+Conformal field theory, the quantum Hall effect and topological phases, Calogero–Sutherland fluids and transport in low-dimensional systems.
+
+- [Guillermo R. Zemba](https://dftifsc-cnea.github.io/people-zemba.html): Consulting Researcher, CNEA · CONICET
+
+## Nuclear structure and reactions
+
+Nuclear structure, collective motion and pairing correlations, and nuclear reactions.
+
+- [Ernesto E. Maqueda](https://dftifsc-cnea.github.io/people-maqueda.html): Consulting Researcher, CNEA
+
+## Computational materials physics
+
+Atomistic and ab initio simulation of defects, diffusion and interfaces in metallic alloys of nuclear interest.
+
+- [Viviana P. Ramunni](https://dftifsc-cnea.github.io/people-ramunni.html): Independent Researcher, CONICET
+
+## Affiliation
+
+- Parent institution: [CNEA](https://www.argentina.gob.ar/cnea)
+- Address: Av. General Paz 1499 (CP 1650), San Martín, Buenos Aires, Argentina
