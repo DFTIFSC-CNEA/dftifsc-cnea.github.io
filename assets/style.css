@@ -310,3 +310,9 @@ footer a{color:var(--accent)}
 .gtag:hover span,.gtag:focus span{opacity:1}
 .gtag:hover,.gtag:focus{box-shadow:0 0 0 3px rgba(255,255,255,.85)}
 @media (hover:none){.gtag span{font-size:.75rem}}
+.person h3 a{color:inherit;text-decoration:none}
+.person h3 a:hover{color:var(--accent,#e8590c)}
+.person.solo{display:flex;gap:1.5rem;align-items:flex-start;margin:1.5rem 0 2rem}
+.av.big{width:150px;height:150px;font-size:2.4rem}
+@media (max-width:560px){.person.solo{flex-direction:column}.av.big{width:120px;height:120px}}
+.pubs .tag{align-self:flex-start;margin:.15rem 0}
