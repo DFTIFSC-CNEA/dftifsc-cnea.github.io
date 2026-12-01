@@ -140,6 +140,7 @@ a.gcard:hover{transform:translateY(-3px);box-shadow:var(--shadow-up);border-colo
 .pt a{color:var(--text);text-decoration:none;font-weight:600}
 .pt a:hover{color:var(--accent)}
 .pa,.pj{font-size:.9rem;color:var(--muted)}
+.pa b{color:var(--text);font-weight:600}
 .pj{font-style:italic}
 .tag{display:inline-block;font-size:.72rem;padding:0 .5rem;border-radius:20px;background:var(--gold-soft);color:var(--text);vertical-align:middle}
 .filters{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin:0 0 1rem;position:sticky;top:67px;background:var(--bg);padding:.8rem 0;z-index:2;border-bottom:1px solid var(--line)}
