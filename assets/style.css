@@ -316,3 +316,6 @@ footer a{color:var(--accent)}
 .av.big{width:150px;height:150px;font-size:2.4rem}
 @media (max-width:560px){.person.solo{flex-direction:column}.av.big{width:120px;height:120px}}
 .pubs .tag{align-self:flex-start;margin:.15rem 0}
+.svh{margin:1.2rem 0 .4rem;font-size:1.05rem}
+.supv{margin:0 0 1rem;padding-left:1.2rem;line-height:1.45}
+.supv li{margin:.3rem 0}
