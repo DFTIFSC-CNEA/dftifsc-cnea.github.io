@@ -319,3 +319,10 @@ footer a{color:var(--accent)}
 .svh{margin:1.2rem 0 .4rem;font-size:1.05rem}
 .supv{margin:0 0 1rem;padding-left:1.2rem;line-height:1.45}
 .supv li{margin:.3rem 0}
+/* Foto 1983 con nombres al pasar el cursor */
+.ftags{position:relative}
+.ftag{position:absolute;width:2.4%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;cursor:pointer;outline:none}
+.ftag:hover,.ftag:focus{box-shadow:0 0 0 2px #fff,0 0 0 4px var(--accent)}
+.ftag::after{content:attr(data-n);position:absolute;left:50%;bottom:calc(100% + 8px);transform:translateX(-50%);white-space:nowrap;background:rgba(15,23,42,.92);color:#fff;font-size:.8rem;padding:.2rem .5rem;border-radius:5px;opacity:0;pointer-events:none;transition:opacity .15s}
+.ftag:hover::after,.ftag:focus::after{opacity:1}
+@media (max-width:600px){.ftag{width:4%}}
