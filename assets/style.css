@@ -251,6 +251,7 @@ footer a{color:var(--accent)}
 .hist p,.hist li,.hist dd{text-wrap:pretty}
 .hist p,.hist ul li,.hist dd,.hist .notes li{text-align:justify;hyphens:auto;-webkit-hyphens:auto}
 .hist .tl li{text-align:left;hyphens:manual}
+.hist figcaption{text-align:justify;hyphens:auto;-webkit-hyphens:auto}
 .hist h2{margin-top:3rem}
 .hist h3{font-size:1.25rem;margin:2rem 0 .6rem}
 .hist h4{font-family:var(--serif);font-size:1.05rem;margin:1.5rem 0 .4rem;color:var(--accent)}
