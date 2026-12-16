@@ -8,7 +8,7 @@ We are the Theoretical Physics Department of the Gerencia de Investigación y Ap
 
 - [Research lines](https://dftifsc-cnea.github.io/research.html)
 - [People](https://dftifsc-cnea.github.io/people.html)
-- [Publications](https://dftifsc-cnea.github.io/publications.html): 1044 works by department members
+- [Publications](https://dftifsc-cnea.github.io/publications.html): 1046 works by department members
 - [Opportunities for students and postdocs](https://dftifsc-cnea.github.io/join.html)
 - [Spanish version](https://dftifsc-cnea.github.io/es/)
 
